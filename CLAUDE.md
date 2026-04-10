@@ -6,6 +6,12 @@
 
 ---
 
+## Goal of the project
+
+Create a more comfortable experiance than this python cli tool at D:\Repos\vibed\fantiadl by creating a nice UI/UX with Svelte 5 and TailwindCSS.
+
+---
+
 You are able to use the Svelte MCP server, where you have access to comprehensive Svelte 5 and SvelteKit documentation. Here's how to use the available tools effectively:
 
 ## Available MCP Tools:
